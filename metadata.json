@@ -1,0 +1,7 @@
+{
+  "name": "Football Match Finder Pro",
+  "description": "A complete system for managing football games, teams, and players. This application allows users to discover, join, and manage local football matches, helping communities organize games and find teammates.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
